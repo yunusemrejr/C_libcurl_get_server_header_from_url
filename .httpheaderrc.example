@@ -1,0 +1,53 @@
+# HTTP Header Inspector Configuration File
+# Copy this file to ~/.httpheaderrc or ./.httpheaderrc to use
+# 
+# Note: Command-line arguments override these settings
+# Lines starting with # are comments
+
+# Default URL to inspect if none is provided
+# url=https://example.com
+
+# Follow redirects by default (true/false)
+# follow_redirects=true
+
+# Enable JSON output by default (true/false)
+# json_output=false
+
+# Enable verbose mode by default (true/false)
+# verbose=false
+
+# Enable quiet mode by default (true/false)
+# quiet=false
+
+# Disable colored output by default (true/false)
+# no_color=false
+
+# Default HTTP method (GET, POST, HEAD, PUT, DELETE, etc.)
+# method=GET
+
+# Custom headers (one per line, can have multiple)
+# header=User-Agent: HTTPHeaderInspector/2.0
+# header=Accept: application/json
+# header=Authorization: Bearer YOUR_TOKEN_HERE
+
+# Example configurations for different use cases:
+
+# API Development
+# url=https://api.example.com
+# method=GET
+# header=Authorization: Bearer YOUR_API_TOKEN
+# header=Accept: application/json
+# json_output=true
+
+# Security Auditing
+# follow_redirects=true
+# verbose=true
+
+# CI/CD Integration
+# quiet=true
+# json_output=true
+# no_color=true
+
+# Quick Testing
+# url=https://httpbin.org/headers
+# verbose=true

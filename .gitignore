@@ -1,0 +1,35 @@
+# Compiled binaries
+httpheader
+*.o
+*.out
+*.exe
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build artifacts
+*.a
+*.so
+*.dylib
+
+# Configuration (user-specific)
+.httpheaderrc
+
+# Test outputs
+test_output/
+*.log
+
+# Core dumps
+core
+core.*
